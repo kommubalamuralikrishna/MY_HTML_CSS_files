@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>float</title>
+    <style>
+        .balu{
+            border: 3px solid black;
+            display: flow-root;/*without giving this line the pic comes out from the div border*/
+        }
+        #b{
+            float: left;
+            margin-right:10px ;
+            margin-bottom: 3px;
+        }
+        h1{
+            text-align: center;
+        }
+        #b1{
+            float:right;
+            margin-bottom: 10px;
+            margin-left: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="balu">
+        <h1>BALU</h1>
+        <!--float allows other elements to flow around it-->
+        <img src="baluchild.jpg" alt="balu" id="b" width="200px">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsam autem adipisci explicabo quidem natus magni incidunt quaerat asperiores! Numquam natus fuga, ut ducimus placeat cumque possimus officiis sunt quisquam nulla!</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsam autem adipisci explicabo quidem natus magni incidunt quaerat asperiores! Numquam natus fuga, ut ducimus placeat cumque possimus officiis sunt quisquam nulla!</p>
+        <img src="baluchild.jpg" alt="balu" id="b1" width="200px">
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsam autem adipisci explicabo quidem natus magni incidunt quaerat asperiores! Numquam natus fuga, ut ducimus placeat cumque possimus officiis sunt quisquam nulla!</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsam autem adipisci explicabo quidem natus magni incidunt quaerat asperiores! Numquam natus fuga, ut ducimus placeat cumque possimus officiis sunt quisquam nulla!</p>
+
+    </div>
+</body>
+</html>

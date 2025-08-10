@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>overflow</title>
+    <style>
+        div{
+            border: 3px solid red;/*for this border fully covers the text inside div*/
+            height: 50px;/*for this border  covers the text upto the height only*/
+            overflow: auto;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex laudantium odit voluptate? Incidunt possimus magni delectus sed quis expedita consequatur, eum, blanditiis ducimus harum nihil amet, nostrum eius deserunt ipsam?</p>
+    </div>
+    <!--for "overflow:scroll" border  covers the text,by scroll up and down we can access the text-->
+    <!--for "overflow:hidden" border  covers the text upto its height but other text will be hidden.we can access that other text-->
+    <!--for "overflow:clip" it is as like as hidden-->
+    <!--for "overflow:auto" it is as like as scroll-->
+
+
+</body>
+</html>

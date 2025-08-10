@@ -1,0 +1,21 @@
+
+/*colours #,hsl,rgb are accessed by color picker*/
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1em;
+    font-weight: bold;
+    font-style: italic;
+    background-color:rgb(196, 204, 196) ;
+}
+#p1{
+    color: tomato;
+}
+#p2{
+    color: #2a77c9;
+}
+#p3{
+    color: hsl(211, 65%, 48%);
+}
+#p4{
+    color: hsl(238, 87%, 48%);
+}

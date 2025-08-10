@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>psuedo elements</title>
+    <style>
+        h1::first-letter{
+            font-size: 2em;
+            font-style: italic;
+        }
+        p::first-line{
+            background-color: aqua;
+        }
+        p::selection{
+            background-color: aquamarine;
+            color: brown;
+        }
+        #fruit::marker{
+
+        }
+        #a::after{
+            content:"🎮";
+        }
+        #fruit li::marker{
+            content: "T ";
+            color: green;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Heading</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi nesciunt quisquam explicabo excepturi atque enim itaque porro praesentium? Omnis voluptates itaque temporibus. Magnam suscipit, asperiores perspiciatis unde cum aperiam eum!</p>
+    <br><br>
+    <ul id="fruit">
+        <li id="a">apple</li>
+        <li id="b">banana</li>
+        <li id="c">orange</li>
+    </ul>
+</body>
+</html>

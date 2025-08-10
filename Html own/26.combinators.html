@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>combinators</title>
+    <style>
+        #c1 > #c11 {
+            color: antiquewhite;
+        }
+        #c1~p{
+            color: blue;
+        }
+        #c1+p{
+            color: green;
+        }
+        
+    </style>
+</head>
+<body>
+    <!--combinators explains the relation between listed selectors
+     =decendent
+    +=adjacent sibling
+    ~=general sibling
+    >=child
+    
+    -->
+    <div id="c1">
+        <p>div1</p>
+        <div id="c11">
+            <p>div1-> div</p>
+        </div>
+    </div>
+    <p>para1</p>
+    <div id="c2">
+        <p>para2</p>
+    </div>
+    <p>para3</p>
+</body>
+</html>

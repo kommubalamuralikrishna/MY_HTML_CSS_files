@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drop down</title>
+    <style>
+        .dropdown{
+            display: inline-block;/*if i didn't give this then dropdown opens when we hover on side of the button also*/
+        }
+        .dropdown button{
+            background-color: brown;
+            color: aliceblue;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+        .dropdown button:hover{
+            background-color:green;
+            color: aliceblue;
+        }
+        .dropdown a{
+            display: block;
+            text-decoration: none;
+            color: black;
+            padding: 10px 15px;
+        }
+        .dropdown .content{
+            display: none;
+            position: absolute;
+            background-color: yellow;
+        }
+        .dropdown:hover .content{
+            display: block;
+        }
+        .dropdown a:hover{
+           background-color: blue;
+        }
+    </style>
+</head>
+<body>
+    <div class="dropdown">
+        <button>food</button>
+        <div class="content">
+            <a href="">biriyani</a>
+            <a href="">chicken</a>
+            <a href="">chapathi</a>
+        </div>
+    </div>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sunt excepturi natus, fugit earum optio incidunt obcaecati iste nulla magnam, possimus minima beatae est quia illum facere quaerat consequatur sed! Debitis.</p>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex box</title>
+    <style>
+        
+        .box{
+            width: 150px;
+            height: 150px;
+            font-size: 8em;
+            text-align: center;
+            border-radius: 15px;
+            
+        }
+        #box1{
+            background-color: red;
+            /*align-self: flex-end -> box1 moves to bottom*/
+            /*order:1 -> this puts box1 at the end of the items*/
+            /*order:-1 -> this puts box1 at the beginning of the items*/           
+        }
+        #box2{
+            background-color: green;
+            /*align-self: center -> box1 moves to bottom*/
+            
+        }
+        #box3{
+            background-color: yellow;
+        }
+        #box4{
+            background-color: blue;
+        }
+        .container{
+            border: 15px solid black;/*align-items are applied only in border*/
+            height: 90vh;
+            display: flex;/*default flex direction is row*/
+            /*flex-direction: column -> gives items in column*/
+            /*flex-direction: row-reverse -> items are started from right side*/
+            /*flex-direction: column-reverse ->column elements are reversed*/
+            /*justify-content: flex-start -> is equal to display: flex*/
+            /*justify-content: flex-end -> items moved to right without changing positions*/
+            /*justify-content: center ->items comes at center*/
+            /*justify-content: space-between-> gives space between them*/
+            /*justify-content: space-around -> gives space at around of each item*/
+            /*align-items: self-end* -> items come to bottom of the border/
+            /*align-items: center* -> items come to center of the border*/
+            /*flex-wrap: wrap -> when window size is less then items anni irukkuntai appudu 
+                                ee command vadithe sariponi vanni kindhaki vachesthai*/
+            /*column-gap: 1em -> it gives gap b/w columns*/
+            /*row-gap:1em -> gives gap b/w rows*/
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box" id="box1">1</div>
+        <div class="box" id="box2">2</div>
+        <div class="box" id="box3">3</div>
+        <div class="box" id="box4">4</div>
+        
+    </div>
+</body>
+</html>

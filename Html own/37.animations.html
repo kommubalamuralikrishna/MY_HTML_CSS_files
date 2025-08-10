@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        .box{
+            height: 150px;
+            width: 150px;
+            border: 5px solid;
+            border-radius: 250px;
+            font-size: 9em;
+            text-align: center;
+            background-color: orange;
+            animation: grow;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+        @keyframes slideleft {
+            from{transform: translateX(300px);}    
+        }
+        @keyframes slideright {
+            to{transform: translateX(300px);}    
+        }
+        @keyframes slideup {
+            from{transform: translateY(300px);}
+        }
+        @keyframes slidedown{
+            to{transform: translateY(300px);}
+        }
+        @keyframes rotate {
+            50%{transform: rotate(360deg);}
+        }
+        @keyframes grow {
+            50%{transform: scale(2,2);}
+            100%{transform: scale(-2,2);}
+        }
+        @keyframes fade{
+            50%{opacity: 0;}
+        }
+        @keyframes bg {
+            20%{background-color: aqua;}
+            40%{background-color: brown;}
+            60%{background-color: green;}
+            80%{background-color: yellow;}
+        }
+    </style>
+</head>
+<body>
+    <div class="box">1</div>
+</body>
+</html>

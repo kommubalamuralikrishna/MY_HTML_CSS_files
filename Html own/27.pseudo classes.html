@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>psuedo classes</title>
+    <style>
+        a{
+            color: aqua;
+        }
+        a:hover{
+            color: black;
+            font-size: 1.1em;
+        }
+        a:active{
+            color: purple;
+        }
+        a:visited{
+            color: red;
+        }
+        li:hover{
+            background-color: brown;
+        }
+        li:not(:hover){
+            background-color: aqua;
+        }
+        li:nth-child(3){
+            color:red;
+        }
+        #div1 p{
+            background-color: aqua;
+            display: none;
+        }
+        #div1:hover p{
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <a href="https://www.google.com" target="_blank">google</a>
+    <br><br>
+     <ol>
+        <li>list1</li>
+        <li>list2</li>
+        <li>list3</li>
+        <li>list4</li>
+        <li>list5</li>
+     </ol>
+     <div id="div1">
+        hover here
+        <p>div1</p>
+     </div>
+</body>
+</html>

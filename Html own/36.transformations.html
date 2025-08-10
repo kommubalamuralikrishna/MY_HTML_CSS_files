@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transformations</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        .container{
+
+        }
+        .box{
+            transform: translateX(100px) rotateZ(45deg) scale(1);
+        }
+        #box1{
+            height: 150px;
+            width: 150px;
+            border: 5px solid;
+            font-size: 8em;
+            text-align: center;
+            background-color: brown;
+           
+            /*transform: translateX(50px) -> moving box1 in 50px in x axis*/
+            /*transform: translatey(50px) -> moving box1 in 50px in y axis*/
+            /*transform: translate(50px,50px) -> moving box1 in 50px x axis and 50px y axis*/
+            /*transform: rotateX(180deg) -> rotating box1 in x axis*/
+            /*transform: rotatey(180deg) -> rotating box1 in y axis*/
+            /*transform: rotateZ(50deg) -> rotating box1 in z axis*/
+            /*transform: scaleX(2) -> zooming in x axis,we can do zoom out by point valus*/
+            /*transform: scaley(2) -> zooming in y axis,we can do zoom out by point valus*/
+            /*transform: scale(2,2) -> zooming*/
+            /*transform: skewX(30deg) -> stretching in x-axis*/
+            /*transform: skewY(30deg)->stretching in y-axis*/
+            /*transform: skew(30deg,20deg)->stretching in x-axis and y-axis*/
+        }
+        #box2{
+            height: 150px;
+            width: 150px;
+            border: 5px solid;
+            font-size: 8em;
+            text-align: center;
+            background-color: green;
+        }
+        #box3{
+            height: 150px;
+            width: 150px;
+            border: 5px solid;
+            font-size: 8em;
+            text-align: center;
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box" id="box1">1</div>
+        <div class="box" id="box2">2</div>
+        <div class="box" id="box3">3</div>
+    </div>
+</body>
+</html>

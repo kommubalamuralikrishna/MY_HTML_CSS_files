@@ -1,0 +1,19 @@
+/*tags are directly styled by using tag names*/
+body{
+    background-color: black;
+    color:white;
+}
+h1{
+    color: brown;
+}
+p{
+    color: blue;
+}
+/*id's styled by using # and id*/
+#p1{
+    color: aqua;
+}
+/*class are styled by using . and  class*/
+.even{
+    background-color: aqua;
+}
